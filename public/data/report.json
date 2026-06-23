@@ -1,0 +1,61 @@
+{
+  "date": "2026-06-23",
+  "generatedAt": "2026-06-23T06:00:00.000Z",
+  "categories": [
+    {
+      "name": "Digital Health",
+      "icon": "🏥",
+      "items": [
+        {
+          "headline": "Click Refresh to load today's report",
+          "summary": "This is a placeholder report. Click the Refresh button above to generate a live daily update powered by Claude AI.",
+          "source": "Daily Industry Updates"
+        }
+      ]
+    },
+    {
+      "name": "Digital Media",
+      "icon": "📺",
+      "items": [
+        {
+          "headline": "Report not yet generated",
+          "summary": "Use the Refresh button to generate your first AI-powered daily industry briefing.",
+          "source": "Daily Industry Updates"
+        }
+      ]
+    },
+    {
+      "name": "AI Developments",
+      "icon": "🤖",
+      "items": [
+        {
+          "headline": "Awaiting report generation",
+          "summary": "Click Refresh to fetch the latest AI developments curated by Claude.",
+          "source": "Daily Industry Updates"
+        }
+      ]
+    },
+    {
+      "name": "Regulatory Changes",
+      "icon": "⚖️",
+      "items": [
+        {
+          "headline": "Placeholder regulatory update",
+          "summary": "Generate a report to see today's regulatory news and policy changes.",
+          "source": "Daily Industry Updates"
+        }
+      ]
+    },
+    {
+      "name": "Market Trends",
+      "icon": "📈",
+      "items": [
+        {
+          "headline": "Market data placeholder",
+          "summary": "Refresh to get today's curated market trends and financial news.",
+          "source": "Daily Industry Updates"
+        }
+      ]
+    }
+  ]
+}
